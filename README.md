@@ -1,7 +1,7 @@
 <div align="center">
 
 # Omprakash Sahani
-### ML Systems Engineer · Distributed Infrastructure · Performance Engineering
+### ML Systems Engineer · Software Engineer · Distributed Systems
 
 </div>
 
@@ -12,60 +12,90 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://ml-systems-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omprakashsahani/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=Omprakash.Sahani1206@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmprakashSahani)
 
 </div>
 
 ## About
 
-I build machine learning infrastructure from first principles, focusing on distributed training systems, transformer inference, observability, and performance engineering.
+I build tools for understanding how machine learning systems behave in practice — how they scale, where they regress, what they fail to evaluate, and how their behavior can be measured more reliably.
 
-My work explores how communication overhead, memory scaling, synchronization cost, and inference latency shape real-world ML system behavior.
-
----
-
-## Core Infrastructure Projects
-
-| Project | Focus |
-|---|---|
-| [Atlas AI](https://github.com/OmprakashSahani/atlas-ai) | Distributed AI infrastructure platform for transformer systems, inference optimization, observability, and performance engineering |
-| [Distributed Training Profiler](https://github.com/OmprakashSahani/dist-training-profiler) | Systems profiler for communication overhead, scaling efficiency, memory bottlenecks, and ZeRO optimization analysis |
-| [Benchmark Guardian](https://github.com/OmprakashSahani/benchmark-guardian) | Automated benchmark regression detection platform with GitHub App integration and performance intelligence workflows |
-| [Distributed Training Simulator](https://github.com/OmprakashSahani/distml-core) | Data-parallel scaling simulation with all-reduce communication analysis |
-| [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine) | Reverse-mode autodiff engine with dynamic computation graphs and scaling analysis |
-| [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit) | Systems-oriented auditor for reproducibility, engineering quality, and ML infrastructure signals |
+My current work spans robotics data systems, performance regression infrastructure, retrieval evaluation, distributed training, and transformer inference.
 
 ---
 
-## Engineering Philosophy
+## Selected Work
 
-- ***Measure before optimizing***
-- ***Treat memory as a first-class constraint***
-- ***Make trade-offs explicit***
-- ***Design reproducible and observable systems***
+### [LeRobot State Atlas](https://github.com/OmprakashSahani/lerobot-state-atlas)
+
+Tools for exploring state-space and workspace coverage in LeRobot datasets.
+
+The project uses robot state trajectories and URDF-based forward kinematics to analyze workspace coverage, episode behavior, under-explored regions, and dataset structure through interactive 3D visualizations.
+
+[***Live Demo***](https://lerobot-state-atlas.vercel.app/)
+
+---
+
+### [Codex Benchmark Guardian](https://github.com/OmprakashSahani/codex-benchmark-guardian)
+
+Performance regression infrastructure for pull requests.
+
+It compares benchmark evidence, identifies material regressions, produces bounded repair guidance, and verifies fixes through a protected benchmark gate while leaving the final merge decision to a human.
+
+[***Live Demo***](https://codex-benchmark-guardian.vercel.app/)
 
 ---
 
-## Current Focus
+### [SearchEval Lab](https://github.com/OmprakashSahani/searcheval-lab)
 
-- Transformer inference systems
-- Distributed runtime behavior
-- Communication and synchronization overhead
-- Memory-aware ML infrastructure
-- Benchmark automation and regression analysis
-- Observability for ML systems
+Evaluation infrastructure for search and retrieval systems.
+
+It provides reproducible benchmark datasets, TF-IDF, BM25 and hybrid retrieval baselines, ranking metrics, weak-query analysis, benchmark artifacts, and regression detection across runs.
 
 ---
+
+### [Atlas AI](https://github.com/OmprakashSahani/atlas-ai)
+
+An ML systems project built from first principles to study distributed training, transformer inference, KV-cache behavior, memory scaling, serving, observability, and performance.
+
+---
+
+## More Projects
+
+| Project                                                                                    | Focus                                                                                        |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| [Distributed Training Profiler](https://github.com/OmprakashSahani/dist-training-profiler) | Communication overhead, scaling efficiency, memory use, and distributed-training bottlenecks |
+| [Benchmark Guardian](https://github.com/OmprakashSahani/benchmark-guardian)                | Benchmark regression detection for GitHub pull requests                                      |
+| [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit)            | Reproducibility and engineering-quality analysis for ML projects                             |
+| [Distributed Training Simulator](https://github.com/OmprakashSahani/distml-core)           | Data-parallel scaling and all-reduce communication analysis                                  |
+| [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine)                      | Reverse-mode automatic differentiation with dynamic computation graphs                       |
+
+---
+
+## Areas I Work On
+
+* ML systems and AI infrastructure
+* Distributed training and communication
+* Transformer inference and memory behavior
+* Performance benchmarking and regression detection
+* Search and retrieval evaluation
+* Robotics data systems
+* Reproducibility and observability
+
+---
+
+## Engineering Approach
+
+I prefer to measure systems before optimizing them, make assumptions explicit, and keep performance and evaluation claims backed by reproducible evidence.
+
+---
+
+<div align="center">
 
 ## Technical Focus
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Python · C++ |
-| **Infrastructure** | FastAPI · GitHub Apps · SQLite · CI/CD |
-| **ML Systems** | Distributed Training · Autograd · Transformers |
-| **Performance** | Profiling · Benchmarking · Memory Analysis |
-| **Systems** | Multiprocessing · Synchronization · Communication |
+**Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js**
+
+</div>
 
 ---
 

@@ -3,17 +3,11 @@
 # Omprakash Sahani
 ### ML Systems Engineer · Software Engineer · Distributed Systems
 
+**[Portfolio](https://ml-systems-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/omprakashsahani/) · [Email](mailto:Omprakash.Sahani1206@gmail.com)**
+
 </div>
 
 ---
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://ml-systems-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omprakashsahani/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=Omprakash.Sahani1206@gmail.com)
-
-</div>
 
 ## About
 
@@ -94,25 +88,6 @@ I prefer to measure systems before optimizing them, make assumptions explicit, a
 ## Technical Focus
 
 **Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js**
-
-</div>
-
----
-
-<div align="center">
-
-## Engineering Metrics
-
-<img height="165" src="https://github-readme-stats-dusky-one-34.vercel.app/api/top-langs/?username=OmprakashSahani&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" />
-<br/><br/>
-
-<img src="https://github-readme-stats-dusky-one-34.vercel.app/api?username=OmprakashSahani&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" />
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=OmprakashSahani&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OmprakashSahani&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true&radius=12&title_color=58A6FF&custom_title=Contribution%20Graph" />
 
 </div>
 

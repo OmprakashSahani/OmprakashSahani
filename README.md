@@ -90,5 +90,3 @@ I prefer to measure systems before optimizing them, make assumptions explicit, a
 **Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js**
 
 </div>
-
----

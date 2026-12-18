@@ -47,8 +47,12 @@ Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [C
 <table align="center">
   <tr>
     <td align="center">
+      <b>Languages</b><br>
+      Python · TypeScript · JavaScript · SQL<br><br>
       <b>Tools</b><br>
-      Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js
+      FastAPI · Next.js · React · Three.js · Pytest · GitHub Actions · Linux<br><br>
+      <b>Learning now</b><br>
+      PyTorch · imitation learning (ACT) · reinforcement learning (PPO)
     </td>
   </tr>
 </table>

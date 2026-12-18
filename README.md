@@ -3,7 +3,7 @@
 # Omprakash Sahani
 ### ML Systems Engineer · Software Engineer · Distributed Systems
 
-**[Portfolio](https://omprakashsahani.com) · [LinkedIn](https://www.linkedin.com/in/omprakashsahani/) · [Email](mailto:Omprakash.Sahani1206@gmail.com)**
+**[Portfolio](https://omprakashsahani.com) · [LinkedIn](https://www.linkedin.com/in/omprakashsahani/) · [Email](mailto:hello@omprakashsahani.com)**
 
 </div>
 

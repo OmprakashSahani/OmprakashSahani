@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://omprakashsahani.com"><b>omprakashsahani.com</b></a> ·
-  <a href="https://www.linkedin.com/in/omprakashsahani/">LinkedIn</a> ·
   <a href="mailto:hello@omprakashsahani.com">hello@omprakashsahani.com</a>
 </p>
 

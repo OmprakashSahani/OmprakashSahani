@@ -9,16 +9,16 @@
 ## Selected work
 
 <p>
-  <a href="https://github.com/OmprakashSahani/lerobot-state-atlas"><img src="assets/card-lerobot-state-atlas.svg" width="49%" alt="LeRobot State Atlas: 47,455 frames. Coverage maps for robot datasets. The busiest 10% of voxels hold 58% and 47% of frames."></a>
-  <a href="https://github.com/OmprakashSahani/codex-benchmark-guardian"><img src="assets/card-codex-benchmark-guardian.svg" width="49%" alt="Codex Benchmark Guardian: +135% to 0. Turns a pull-request latency regression into a bounded repair task, then verifies the fix."></a>
+  <a href="https://github.com/OmprakashSahani/lerobot-state-atlas"><img src="assets/card-lerobot-state-atlas.svg" width="49%" alt="LeRobot State Atlas: 47,455 frames. Coverage maps for robot-learning datasets."></a>
+  <a href="https://github.com/OmprakashSahani/codex-benchmark-guardian"><img src="assets/card-codex-benchmark-guardian.svg" width="49%" alt="Codex Benchmark Guardian: +135% to 0. A PR latency regression, repaired and verified."></a>
 </p>
 <p>
-  <a href="https://github.com/OmprakashSahani/evidencepatch"><img src="assets/card-evidencepatch.svg" width="49%" alt="EvidencePatch: 12 / 12 verified. A PATCH / NO_PATCH / ESCALATE gate for evidence-backed changes to clinical software."></a>
-  <a href="https://github.com/OmprakashSahani/thermalshift-ai"><img src="assets/card-thermalshift-ai.svg" width="49%" alt="ThermalShift AI: 20.1% less heat. Moves flexible GPU jobs across sites and hours to cut modeled heat, with every deadline met."></a>
+  <a href="https://github.com/OmprakashSahani/evidencepatch"><img src="assets/card-evidencepatch.svg" width="49%" alt="EvidencePatch: 12 / 12 verified. Evidence-backed changes to clinical software."></a>
+  <a href="https://github.com/OmprakashSahani/thermalshift-ai"><img src="assets/card-thermalshift-ai.svg" width="49%" alt="ThermalShift AI: 20.1% less heat. GPU jobs moved to cut heat, every deadline met."></a>
 </p>
 <p>
-  <a href="https://github.com/OmprakashSahani/searcheval-lab"><img src="assets/card-searcheval-lab.svg" width="49%" alt="SearchEval Lab: 4 metrics. Measures search quality before a change ships: Precision, Recall, MRR and NDCG."></a>
-  <a href="https://omprakashsahani.com/research"><img src="assets/card-now.svg" width="49%" alt="Now: first research paper, in progress. On robot-learning data. Next: how much memory a robot policy needs to adapt."></a>
+  <a href="https://github.com/OmprakashSahani/searcheval-lab"><img src="assets/card-searcheval-lab.svg" width="49%" alt="SearchEval Lab: 4 metrics. Search quality, measured before a change ships."></a>
+  <a href="https://omprakashsahani.com/research"><img src="assets/card-now.svg" width="49%" alt="Now: first research paper, in progress. On robot-learning data. Writing it now."></a>
 </p>
 
 Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [Codex Benchmark Guardian](https://codex-benchmark-guardian.vercel.app/)
@@ -42,4 +42,6 @@ Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [C
 | [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit) | Reproducibility and engineering-quality checks for ML projects |
 | [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine) | Reverse-mode automatic differentiation with dynamic computation graphs |
 
-<sub>Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js &nbsp;·&nbsp; Moon imagery: NASA's Scientific Visualization Studio (CGI Moon Kit).</sub>
+**Tools:** Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js
+
+<sub>Moon imagery: NASA Scientific Visualization Studio, CGI Moon Kit.</sub>

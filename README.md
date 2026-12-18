@@ -42,6 +42,15 @@ Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [C
 | [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit) | Reproducibility and engineering-quality checks for ML projects |
 | [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine) | Reverse-mode automatic differentiation with dynamic computation graphs |
 
-**Tools:** Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js
+<br>
 
-<sub>Moon imagery: NASA Scientific Visualization Studio, CGI Moon Kit.</sub>
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>Tools</b><br>
+      Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Moon imagery: NASA Scientific Visualization Studio, CGI Moon Kit.</sub></p>

@@ -1,91 +1,57 @@
 <div align="center">
 
 # Omprakash Sahani
-### ML Systems Engineer · Software Engineer · Distributed Systems
+### Software engineer, ML systems
 
-**[Portfolio](https://omprakashsahani.com) · [LinkedIn](https://www.linkedin.com/in/omprakashsahani/) · [Email](mailto:hello@omprakashsahani.com)**
+**[omprakashsahani.com](https://omprakashsahani.com) · [LinkedIn](https://www.linkedin.com/in/omprakashsahani/) · [Email](mailto:hello@omprakashsahani.com)**
 
 </div>
 
 ---
 
-## About
+I build things, measure them, find where they break, and make them better.
 
-I build tools for understanding how machine learning systems behave in practice — how they scale, where they regress, what they fail to evaluate, and how their behavior can be measured more reliably.
-
-My current work spans robotics data systems, performance regression infrastructure, retrieval evaluation, distributed training, and transformer inference.
+**Now:** writing my first research paper, on robot-learning data. Open to ML systems and software engineering roles.
 
 ---
 
-## Selected Work
+## Selected work
 
-### [LeRobot State Atlas](https://github.com/OmprakashSahani/lerobot-state-atlas)
+### [LeRobot State Atlas](https://github.com/OmprakashSahani/lerobot-state-atlas) · [Live demo](https://lerobot-state-atlas.vercel.app/)
+Coverage maps for robot-learning datasets. The busiest 10% of voxels hold 58% (left arm) and 47% (right arm) of frames, and about three-quarters of visited voxels appear in only one episode.
 
-Tools for exploring state-space and workspace coverage in LeRobot datasets.
+### [Codex Benchmark Guardian](https://github.com/OmprakashSahani/codex-benchmark-guardian) · [Live demo](https://codex-benchmark-guardian.vercel.app/)
+Turns a pull-request performance regression into a bounded Codex repair task, then verifies the fix against protected benchmark evidence. On a real PR, a +135.21% latency regression was repaired to zero material regressions.
 
-The project uses robot state trajectories and URDF-based forward kinematics to analyze workspace coverage, episode behavior, under-explored regions, and dataset structure through interactive 3D visualizations.
+### [EvidencePatch](https://github.com/OmprakashSahani/evidencepatch)
+A deterministic PATCH / NO_PATCH / ESCALATE gate for evidence-backed changes to clinical software: 12 / 12 synthetic cases verified, against 11 / 12 for plain Codex.
 
-[***Live Demo***](https://lerobot-state-atlas.vercel.app/)
-
----
-
-### [Codex Benchmark Guardian](https://github.com/OmprakashSahani/codex-benchmark-guardian)
-
-Performance regression infrastructure for pull requests.
-
-It compares benchmark evidence, identifies material regressions, produces bounded repair guidance, and verifies fixes through a protected benchmark gate while leaving the final merge decision to a human.
-
-[***Live Demo***](https://codex-benchmark-guardian.vercel.app/)
-
----
+### [ThermalShift AI](https://github.com/OmprakashSahani/thermalshift-ai)
+Moves flexible GPU workloads across sites and hours to cut modeled heat exposure: 20.1% lower than First Available in a predeclared summer replay, with every deadline met.
 
 ### [SearchEval Lab](https://github.com/OmprakashSahani/searcheval-lab)
-
-Evaluation infrastructure for search and retrieval systems.
-
-It provides reproducible benchmark datasets, TF-IDF, BM25 and hybrid retrieval baselines, ranking metrics, weak-query analysis, benchmark artifacts, and regression detection across runs.
+Measures search quality before a change ships: reproducible benchmark runs with Precision, Recall, MRR and NDCG, latency tracking, weak-query reports and regression checks.
 
 ---
 
-### [Atlas AI](https://github.com/OmprakashSahani/atlas-ai)
+## Experiments
 
-An ML systems project built from first principles to study distributed training, transformer inference, KV-cache behavior, memory scaling, serving, observability, and performance.
+| Project | What it is |
+| --- | --- |
+| [SplatLab](https://github.com/OmprakashSahani/splatlab) | Gaussian Splatting tool for asset inspection, camera analysis, rendering and performance diagnostics (in progress) |
+| [Atlas AI](https://github.com/OmprakashSahani/atlas-ai) | ML systems platform for transformers, distributed runtime, inference serving, benchmarking and observability |
 
----
+## Earlier projects
 
-## More Projects
-
-| Project                                                                                    | Focus                                                                                        |
-| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
-| [Distributed Training Profiler](https://github.com/OmprakashSahani/dist-training-profiler) | Communication overhead, scaling efficiency, memory use, and distributed-training bottlenecks |
-| [Benchmark Guardian](https://github.com/OmprakashSahani/benchmark-guardian)                | Benchmark regression detection for GitHub pull requests                                      |
-| [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit)            | Reproducibility and engineering-quality analysis for ML projects                             |
-| [Distributed Training Simulator](https://github.com/OmprakashSahani/distml-core)           | Data-parallel scaling and all-reduce communication analysis                                  |
-| [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine)                      | Reverse-mode automatic differentiation with dynamic computation graphs                       |
-
----
-
-## Areas I Work On
-
-* ML systems and AI infrastructure
-* Distributed training and communication
-* Transformer inference and memory behavior
-* Performance benchmarking and regression detection
-* Search and retrieval evaluation
-* Robotics data systems
-* Reproducibility and observability
-
----
-
-## Engineering Approach
-
-I prefer to measure systems before optimizing them, make assumptions explicit, and keep performance and evaluation claims backed by reproducible evidence.
+| Project | What it is |
+| --- | --- |
+| [Distributed Training Profiler](https://github.com/OmprakashSahani/dist-training-profiler) | Communication overhead, scaling efficiency and memory use in distributed training |
+| [ML Reproducibility Auditor](https://github.com/OmprakashSahani/ml-repro-audit) | Reproducibility and engineering-quality checks for ML projects |
+| [Autograd Engine](https://github.com/OmprakashSahani/autograd-engine) | Reverse-mode automatic differentiation with dynamic computation graphs |
 
 ---
 
 <div align="center">
-
-## Technical Focus
 
 **Python · C++ · TypeScript · PyTorch · FastAPI · GitHub Actions · Next.js**
 

@@ -1,8 +1,8 @@
 <a href="https://omprakashsahani.com"><img src="assets/banner.svg" width="100%" alt="Omprakash Sahani. Software engineer, ML systems. I build things, measure them, find where they break, and make them better. Available now, Kolhapur, India."></a>
 
 <p align="center">
-  <a href="https://omprakashsahani.com"><b>omprakashsahani.com</b></a> ·
-  <a href="mailto:hello@omprakashsahani.com">hello@omprakashsahani.com</a>
+  <a href="https://omprakashsahani.com"><img src="assets/button-site.svg" height="44" alt="omprakashsahani.com"></a>&nbsp;&nbsp;
+  <a href="mailto:hello@omprakashsahani.com"><img src="assets/button-email.svg" height="44" alt="hello@omprakashsahani.com"></a>
 </p>
 
 ## Selected work

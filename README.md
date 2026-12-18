@@ -21,7 +21,7 @@
   <a href="https://omprakashsahani.com/research"><img src="assets/card-now.svg" width="49%" alt="Now: first research paper, in progress. On robot-learning data. Writing it now."></a>
 </p>
 
-Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [Codex Benchmark Guardian](https://codex-benchmark-guardian.vercel.app/)
+Live demos: [LeRobot State Atlas](https://lerobot-state-atlas.vercel.app/) · [Codex Benchmark Guardian](https://codex-benchmark-guardian.vercel.app/) · [ThermalShift AI](https://thermalshift-ai.onrender.com/)
 
 ## A career in phases
 
